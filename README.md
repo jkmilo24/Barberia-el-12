@@ -134,7 +134,7 @@ Para ejecutar el proyecto localmente se necesita tener instalado Node.js 18 o un
 **1. Clonar el repositorio**
 
 ```bash
-git clone URL_DE_TU_REPOSITORIO
+git clone https://github.com/jkmilo24/Barberia-el-12.git
 ```
 
 **2. Ingresar a la carpeta del proyecto**
